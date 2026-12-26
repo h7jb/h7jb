@@ -1,4 +1,6 @@
-Hi, I'm Mohammad Saleh 👋
+**Hi, I'm Mohammad Saleh 👋
+**
+
 I'm a software developer and the owner of MSZ Studio. I build web applications, backend services, and APIs with a focus on security and scalability.
 
 Technical skills
